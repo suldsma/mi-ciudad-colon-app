@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Mi Ciudad Colón",
+    "slug": "mi-ciudad-colon",
+    "scheme": "miciudadcolon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ar.gob.colon.turismo",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Usamos tu ubicación para mostrarte los lugares cercanos y calcular distancias.",
+        "NSCameraUsageDescription": "Usamos la cámara para sacar la foto de tu visita y leer el código QR del cartel.",
+        "NSPhotoLibraryUsageDescription": "Necesitamos acceso a tus fotos para que puedas elegir una imagen ya existente.",
+        "NSFaceIDUsageDescription": "Usamos Face ID para que puedas volver a entrar rápido a tu cuenta."
+      }
+    },
+    "android": {
+      "package": "ar.gob.colon.turismo",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-camera",
+      "expo-notifications",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        { "faceIDPermission": "Usamos Face ID para que puedas volver a entrar rápido." }
+      ],
+      "expo-sensors"
+    ],
+    "extra": {
+      "router": { "origin": false }
+    }
+  }
+}
