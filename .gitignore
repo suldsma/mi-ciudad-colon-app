@@ -9,3 +9,6 @@ web-build/
 *.mobileprovision
 .env
 .DS_Store
+android/
+ios/
+salida.txt

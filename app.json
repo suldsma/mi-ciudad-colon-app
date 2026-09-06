@@ -54,11 +54,7 @@
         "expo-local-authentication",
         { "faceIDPermission": "Usamos Face ID para que puedas volver a entrar rápido." }
       ],
-      "expo-sensors",
-      [
-        "react-native-maps",
-        { "androidGoogleMapsApiKey": "AIzaSyCw44KNveQ25u4cA31Z0p8kWmka3bRl8KU" }
-      ]
+      "expo-sensors"
     ],
     "extra": {
       "router": { "origin": false },
