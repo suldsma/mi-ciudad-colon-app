@@ -25,6 +25,11 @@
     },
     "android": {
       "package": "ar.gob.colon.turismo",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCw44KNveQ25u4cA31Z0p8kWmka3bRl8KU"
+        }
+      },
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -33,6 +38,7 @@
         "ACCESS_COARSE_LOCATION",
         "ACCESS_FINE_LOCATION",
         "CAMERA",
+        "RECORD_AUDIO",
         "USE_BIOMETRIC",
         "USE_FINGERPRINT",
         "POST_NOTIFICATIONS"
@@ -51,7 +57,10 @@
       "expo-sensors"
     ],
     "extra": {
-      "router": { "origin": false }
+      "router": { "origin": false },
+      "eas": {
+        "projectId": "0eb20f90-ecf1-46c2-b884-ca569bae3ab6"
+      }
     }
   }
 }
