@@ -19,7 +19,7 @@ export default function PantallaMapa() {
   const [cargando, setCargando] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  // Sin seguimiento en vivo acá (alto consumo de batería); alcanza con la
+  // Sin seguimiento en vivo (alto consumo de batería); alcanza con la
   // posición inicial. La flecha de dirección sí usa seguimiento en vivo.
   const { posicion, permisoConcedido } = useUbicacion(false);
 

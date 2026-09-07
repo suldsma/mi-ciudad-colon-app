@@ -30,8 +30,22 @@ export default function Login() {
     <View style={styles.contenedor}>
       <Text style={styles.titulo}>Ingresá para guardar favoritos y tu recorrido</Text>
       {error && <Text style={styles.error}>{error}</Text>}
-      <TextInput style={styles.input} placeholder="Email" autoCapitalize="none" value={email} onChangeText={setEmail} />
-      <TextInput style={styles.input} placeholder="Contraseña" secureTextEntry value={password} onChangeText={setPassword} />
+      <TextInput 
+        style={styles.input} 
+        placeholder="Correo electrónico" 
+        placeholderTextColor="#999"
+        autoCapitalize="none" 
+        value={email} 
+        onChangeText={setEmail} 
+      />
+      <TextInput 
+        style={styles.input} 
+        placeholder="Contraseña" 
+        placeholderTextColor="#999"
+        secureTextEntry 
+        value={password} 
+        onChangeText={setPassword} 
+      />
       <Pressable style={styles.boton} onPress={alIngresar}>
         <Text style={styles.botonTexto}>Ingresar</Text>
       </Pressable>

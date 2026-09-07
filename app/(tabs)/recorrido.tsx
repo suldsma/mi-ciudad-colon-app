@@ -16,7 +16,7 @@ export default function MiRecorrido() {
   const cargar = useCallback(() => {
     if (!usuario) return;
     setVisitas(obtenerVisitas(usuario.id));
-    sincronizarVisitasPendientes(); // intenta subir pendientes cada vez que se entra a la pantalla
+    sincronizarVisitasPendientes(); 
   }, [usuario]);
 
   useFocusEffect(cargar);
